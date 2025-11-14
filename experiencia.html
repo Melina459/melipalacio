@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiencia - Melina Palacio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="script.js"></script>
+  <script src="cambiarTipografia.js"></script>
+  <script src="cambiarFondo.js"></script>
+
+</head>
+<body>
+  <header>
+  <h1><a href="index.html">Melina Palacio</a></h1>
+
+  <!-- Checkbox oculto que controla el menú -->
+  <input type="checkbox" id="menu-toggle">
+  <label for="menu-toggle" class="menu-icon">☰</label>
+  <div class="contenedor-botones-header">
+  <button id="toggle-modo" class="btn">Modo Oscuro</button>
+  <button id="toggle-fondo" class="btn">Fondo Lila</button>
+  </div>
+  <nav class="nav-links">
+    <a href="index.html">Inicio</a>
+    <a href="estudios.html">Estudios</a>
+    <a href="experiencia.html">Experiencia</a>
+    <a href="habilidades.html">Habilidades</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+</header>
+
+<main>
+  <div class="controles-fuente">
+  <div class="botones-fuente">
+    <button onclick="disminuirFuente()">A-</button>
+    <button onclick="resetFuente()">Reset</button>
+    <button onclick="aumentarFuente()">A+</button>
+  </div>
+    <div class="botones-tipografia">
+    <button onclick="fuenteAnterior()">← Fuente anterior</button>
+    <button onclick="siguienteFuente()">Fuente siguiente →</button>
+  </div>
+  </div>
+
+  <section>
+    <h2>Experiencia Laboral</h2>
+    <p>Actualmente trabajo en una <strong>agencia de marketing digital</strong>, donde colaboro en la gestión de redes sociales, campañas de publicidad online y análisis de métricas.</p>
+    <p>También participo en proyectos académicos y personales relacionados con estrategias digitales y comportamiento del consumidor.</p>
+  </section>
+</main>
+
+<footer>© 2025 - Melina Palacio</footer>
+</body>
+</html>

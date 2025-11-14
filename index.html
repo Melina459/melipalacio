@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Melina Palacio - Perfil Personal</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="script.js"></script>
+  <script src="cambiarTipografia.js"></script>
+  <script src="cambiarFondo.js"></script>
+
+
+</head>
+<body>
+  <header>
+  <h1><a href="index.html">Melina Palacio</a></h1>
+
+  <input type="checkbox" id="menu-toggle">
+  <label for="menu-toggle" class="menu-icon">☰</label>
+  <div class="contenedor-botones-header">
+  <button id="toggle-modo" class="btn">Modo Oscuro</button>
+  <button id="toggle-fondo" class="btn">Fondo Lila</button>
+  </div>
+
+
+
+  <nav class="nav-links">
+    <a href="index.html">Inicio</a>
+    <a href="estudios.html">Estudios</a>
+    <a href="experiencia.html">Experiencia</a>
+    <a href="habilidades.html">Habilidades</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+</header>
+
+<main>
+  <button id="btn-persiana" class="btn">Mostrar</button>
+
+<div id="panel-persiana">
+  <p>
+    Este es el contenido que se despliega como una persiana.
+  </p>
+   <div class="controles-fuente">
+  <div class="botones-fuente">
+    <button onclick="disminuirFuente()">A-</button>
+    <button onclick="resetFuente()">Reset</button>
+    <button onclick="aumentarFuente()">A+</button>
+  </div>
+
+  <div class="botones-tipografia">
+    <button onclick="fuenteAnterior()">← Fuente anterior</button>
+    <button onclick="siguienteFuente()">Fuente siguiente →</button>
+  </div>
+  </div>
+  <section>
+    <h2> SOBRE MÍ </h2>
+    <img src="img/mifoto.jpg" alt="Yo  Melina Palacio" class="foto-perfil">
+    <p>¡Hola! Soy <strong>Melina Palacio</strong>, tengo 20 años y actualmente estoy cursando mi tercer año de la <strong>Licenciatura en Negocios Digitales</strong> en la <strong>Universidad Argentina de la Empresa (UADE)</strong>.</p>
+    <p>Trabajo en una agencia de marketing digital, donde participo en la gestión de campañas, redes sociales y estrategias de comunicación. Me apasiona la innovación, el marketing y la transformación digital de los negocios.</p>
+    
+  </section>
+   <a href="https://melina459.github.io/fanpagemelinapalacio/" class="btn">Mi fan page</a>
+</main>
+
+</div>
+
+<footer>© 2025 - Melina Palacio</footer>
+
+
+</body>
+</html>
